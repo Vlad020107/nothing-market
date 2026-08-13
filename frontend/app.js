@@ -1,6 +1,6 @@
 console.log("APP LOADED FROM 8001 VERSION");
 
-const API_URL = "http://127.0.0.1:8001/api";
+const API_URL = "https://nothing-market-api.onrender.com/api";
 
 const productsContainer = document.getElementById("products");
 const cartButton = document.getElementById("cartButton");
