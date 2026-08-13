@@ -8,6 +8,7 @@ DEBUG = True
 ALLOWED_HOSTS = [
     "127.0.0.1",
     "localhost",
+    "nothing-market-api.onrender.com",
 ]
 
 INSTALLED_APPS = [
