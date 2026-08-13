@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nothing Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">NOTHING™</a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О товаре</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <button
+        class="cart-button"
+        id="cartButton"
+        type="button"
+      >
+        Корзина
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Интернет-магазин пустоты</p>
+
+          <h1>
+            Покупай ничего.
+            Получай именно то,
+            что ожидал.
+          </h1>
+
+          <p class="hero__text">
+            Лучший выбор отсутствующих товаров: банка воздуха,
+            коробка пустоты, премиальное ничего и лимитированное
+            абсолютно ничто.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalog" class="btn btn--primary">
+              Смотреть ассортимент
+            </a>
+
+            <a href="#about" class="btn btn--ghost">
+              Как это работает
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="void-preview">
+            <span>ABSOLUTELY</span>
+            <strong>NOTHING</strong>
+          </div>
+
+          <ul class="hero__stats">
+            <li>
+              <strong>1240+</strong>
+              <span>довольных покупателей пустоты</span>
+            </li>
+
+            <li>
+              <strong>0 г</strong>
+              <span>вес большинства товаров</span>
+            </li>
+
+            <li>
+              <strong>∞</strong>
+              <span>пространства внутри упаковки</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Каталог</p>
+            <h2>Ассортимент из ничего</h2>
+          </div>
+
+          <div class="filters">
+            <button
+              class="filter-btn is-active"
+              data-filter="all"
+              type="button"
+            >
+              Все
+            </button>
+
+            <button
+              class="filter-btn"
+              data-filter="classic"
+              type="button"
+            >
+              Классика
+            </button>
+
+            <button
+              class="filter-btn"
+              data-filter="premium"
+              type="button"
+            >
+              Премиум
+            </button>
+
+            <button
+              class="filter-btn"
+              data-filter="gift"
+              type="button"
+            >
+              Подарки
+            </button>
+          </div>
+        </div>
+
+        <!-- Сюда JavaScript вставит товары из FastAPI -->
+        <div class="products" id="products">
+          <p>Загружаем ассортимент...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div>
+          <p class="eyebrow">Концепт</p>
+
+          <h2>
+            Это магазин-шутка,
+            но интерфейс — настоящий
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Сайт демонстрирует карточки товаров, категории, корзину,
+            CTA-кнопки и общую структуру e-commerce проекта.
+          </p>
+
+          <p>
+            По смыслу ты продаёшь ничего, но по frontend показываешь,
+            что умеешь делать нормальный магазинный интерфейс.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+
+        <h2>Частые вопросы</h2>
+
+        <div class="faq-list">
+          <details>
+            <summary>Что я получу после покупки?</summary>
+            <p>Ничего. Но красиво оформленное.</p>
+          </details>
+
+          <details>
+            <summary>Есть ли доставка?</summary>
+            <p>Концептуально — да. Физически — не обязательно.</p>
+          </details>
+
+          <details>
+            <summary>Это можно показать в портфолио?</summary>
+            <p>
+              Да, особенно как пример креативного frontend-проекта.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    aria-label="Корзина"
+  >
+    <div class="cart-drawer__head">
+      <h3>Корзина</h3>
+
+      <button
+        id="closeCart"
+        type="button"
+        aria-label="Закрыть корзину"
+      >
+        ✕
+      </button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">
+        Пока здесь ничего. И это тематично.
+      </p>
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 €</strong>
+      </div>
+
+      <button
+        class="btn btn--primary btn--full"
+        id="checkoutButton"
+        type="button"
+      >
+        Оформить пустоту
+      </button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
