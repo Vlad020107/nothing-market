@@ -3,4 +3,96 @@
   "model": "shop.product",
   "pk": 2,
   "fields": {
-    "name": 
+    "name": "Банка воздуха",
+    "description": "Свежий воздух без добавок и примесей.",
+    "price": "9.00",
+    "category": "classic",
+    "is_available": true,
+    "created_at": "2026-08-13T10:48:10.765Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 3,
+  "fields": {
+    "name": "Коробка пустоты",
+    "description": "Открываешь коробку и находишь ровно ничего.",
+    "price": "14.00",
+    "category": "classic",
+    "is_available": true,
+    "created_at": "2026-08-13T10:48:37.917Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 4,
+  "fields": {
+    "name": "Невидимый стул",
+    "description": "Стул, который идеально вписывается в любой интерьер.",
+    "price": "23.99",
+    "category": "classic",
+    "is_available": true,
+    "created_at": "2026-08-13T10:49:08.605Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 5,
+  "fields": {
+    "name": "Премиальное ничто",
+    "description": "Ничего высшего качества в минималистичной упаковке.",
+    "price": "49.00",
+    "category": "premium",
+    "is_available": true,
+    "created_at": "2026-08-13T10:49:37.135Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 6,
+  "fields": {
+    "name": "Абсолютный вакуум",
+    "description": "Максимальная концентрация отсутствия всего.",
+    "price": "79.00",
+    "category": "premium",
+    "is_available": true,
+    "created_at": "2026-08-13T10:50:28.045Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 7,
+  "fields": {
+    "name": "Лимитированная пустота",
+    "description": "Эксклюзивная пустота ограниченного выпуска.",
+    "price": "99.00",
+    "category": "premium",
+    "is_available": true,
+    "created_at": "2026-08-13T10:50:46.818Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 8,
+  "fields": {
+    "name": "Подарочная пустота",
+    "description": "Идеальный подарок человеку, у которого уже всё есть.",
+    "price": "19.00",
+    "category": "gift",
+    "is_available": true,
+    "created_at": "2026-08-13T10:51:04.942Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 9,
+  "fields": {
+    "name": "Сертификат на ничто",
+    "description": "Позволяет получить ровно ничего в любое удобное время.",
+    "price": "29.00",
+    "category": "gift",
+    "is_available": true,
+    "created_at": "2026-08-13T10:51:30.788Z"
+  }
+}
+]
